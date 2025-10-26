@@ -1,0 +1,37 @@
+body {
+  text-align: center;
+  font-size: 19px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  /* background-color: cornsilk; */
+  background-image: url(bg2.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#contentBox {
+  width: 400px;
+  height: 500px;
+  background-color: rgb(255, 212, 212);
+  padding: 20px;
+  margin: 0 auto;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+#calculate {
+  width: 150px;
+  height: 50px;
+  background-color: gainsboro;
+  color: black;
+  font-size: 15px;
+  /* border: none; */
+  border-radius: 10px;
+}
+
+#resultMessage {
+  font-size: 20px;
+}
+
+#resultPercentage {
+  font-size: 30px;
+}
